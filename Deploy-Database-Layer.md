@@ -104,3 +104,7 @@ a3a4a96b2222        hawaii/voltdb:8.4.2   "/root/voltdb-ent/de…"   3 seconds a
 75e9b9190ce5        hawaii/voltdb:8.4.2   "/root/voltdb-ent/de…"   12 seconds ago      Up 11 seconds       0.0.0.0:8081->8080/tcp   volt2
 015db7c2dccb        hawaii/voltdb:8.4.2   "/root/voltdb-ent/de…"   3 minutes ago       Up 3 minutes        0.0.0.0:8080->8080/tcp   volt1
 ```
+
+### Apache Ignite
+
+You can follow the [offical documentation](https://ignite.apache.org/docs/latest/installation/installing-using-docker) to deploy Ignite.
